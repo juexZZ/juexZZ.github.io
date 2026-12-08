@@ -1,633 +1,222 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <title>Juexiao Zhang</title>
-  
-  <meta name="author" content="Juexiao Zhang adopted from Jon Barron">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-	<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐯</text></svg>">
+  <meta name="author" content="Juexiao Zhang">
+  <meta name="description" content="Juexiao Zhang — PhD student at NYU researching spatial memory, scene representations, and robot learning with foundation models.">
+  <title>Juexiao Zhang</title>
   <link rel="icon" href="images/tiger-emoji.png">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="site.js" defer></script>
 </head>
-
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Juexiao Zhang</name>
-              </p>
-              <p>
-                Hi, I am currently a second year PhD student in computer science at the <a href="https://cs.nyu.edu/home/index.html">Courant Institute at New York University</a> advised by Professor <a href="https://engineering.nyu.edu/faculty/chen-feng">Chen Feng</a>. 
-                My First name in Chinese is 觉晓. It comes from a famous <a href="https://frommetertomeaning.wordpress.com/a-spring-morning-meng-haoran-春晓-孟浩然/">poem</a> in Tang Dynasty (618-907 AD), which depicts a quiet spring morning. 
-                I also go by my English nickname Jeremy.
-              </p>
-              <p>
-                Previously, I obtained my Bachelor's degree in EE from Tsinghua University and my Master's degree in CS from NYU. 
-                During my Master's I was fortunate to work with Prof. Chen Feng AI4CE Lab on scene representation for robotics and Dr. Yubei Chen on unsupervised representation learning. 
-                I am interested in learning scene representations that are useful for robots to understand the world and interact with it.
-              </p>
-              <p style="text-align:center">
-                first.last at nyu dot edu &nbsp/&nbsp
-                <a href="https://www.linkedin.com/in/juexiao-zhang-788453146/">LinkedIn</a> &nbsp/&nbsp
-                <!-- <a href="data/JuexiaoZhang-CV.pdf">CV</a> &nbsp/&nbsp -->
-                <!-- <a href="data/JuexiaoZhang-bio.txt">Bio</a> &nbsp/&nbsp -->
-                <a href="https://scholar.google.com/citations?user=TYxPbcEAAAAJ&hl=en&oi=ao">Google Scholar</a> &nbsp/&nbsp
-                <a href="https://github.com/juexZZ">Github</a>
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/Juexiao.png"><img style="width:100%;max-width:100%" alt="profile photo" src="images/Juexiao-1.jpeg" class="hoverZoomLink"></a>
-            </td>
-          </tr>
-        </tbody></table>
+  <a class="skip-link" href="#research">Skip to research</a>
+  <main class="page">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#background">Background</a>
+    </nav>
+    <header class="profile" id="about">
+      <div class="profile-copy">
+        <h1>Juexiao Zhang <span lang="zh">觉晓</span></h1>
+        <p class="affiliation">Computer Science · New York University</p>
+        <div class="bio"><p> Hi, I am currently a 4th year PhD student in computer science at the <a href="https://cs.nyu.edu/home/index.html">Courant Institute at New York University</a> advised by Professor <a href="https://engineering.nyu.edu/faculty/chen-feng">Chen Feng</a>. My First name in Chinese is 觉晓. It comes from a famous <a href="https://frommetertomeaning.wordpress.com/a-spring-morning-meng-haoran-春晓-孟浩然/">poem</a> in Tang Dynasty (618-907 AD), which depicts a quiet spring morning. I also go by my English nickname Jeremy. </p> <p> Previously, I obtained my Bachelor's degree in EE from Tsinghua University and my Master's degree in CS from NYU. During my Master's I was fortunate to work with Prof. Chen Feng AI4CE Lab on scene representation for robotics and Dr. Yubei Chen on unsupervised representation learning. I am interested in learning scene representations that are useful for robots to understand the world and interact with it. </p></div>
+        <div class="contact-links">
+          <span class="email">first.last at nyu dot edu</span>
+          <a href="https://scholar.google.com/citations?user=TYxPbcEAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
+          <a href="https://github.com/juexZZ">GitHub</a>
+          <a href="https://www.linkedin.com/in/juexiao-zhang-788453146/">LinkedIn</a>
+        </div>
+      </div>
+      <a class="portrait" href="images/Juexiao.png"><img src="images/Juexiao-1.jpeg" alt="Juexiao Zhang" width="200" height="250"></a>
+    </header>
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading>Education</heading>
-            <p>
-              <a href="https://cs.nyu.edu/home/index.html">New York University</a>, 
-              Ph.D in Computer Science, 2023 - present
-              <br>
-              <a href="https://cs.nyu.edu/home/index.html">New York University</a>, 
-              M.S. in Computer Science, 2021 - 2023
-              <br>
-              <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>,
-              B.S. in Electrical Engineering, 2016 - 2020
-            </p>
-          </td>
-        </tr>
-      </tbody></table>
+    <section class="research" id="research" aria-labelledby="research-heading">
+      <div class="section-heading"><h2 id="research-heading">Research</h2><span class="section-aside">Publications &amp; projects</span></div>
+      <p class="research-intro">I study how robots represent the world, remember it, and act in it. My research centers on <a href="#theme-spatial">spatial memory &amp; scene representation and perception</a>, and <a href="#theme-robot">robot learning with foundation models</a>.</p>
+      <div class="paper-filters" role="group" aria-label="Filter papers by research area" hidden>
+        <button type="button" data-filter="all" aria-pressed="true" aria-controls="paper-list">All papers <span>15</span></button> <button type="button" data-filter="theme-spatial" aria-pressed="false" aria-controls="paper-list">Spatial memory <span>2</span></button> <button type="button" data-filter="theme-robot" aria-pressed="false" aria-controls="paper-list">Robot learning <span>3</span></button> <button type="button" data-filter="theme-replearn" aria-pressed="false" aria-controls="paper-list">Earlier work <span>4</span></button> <button type="button" data-filter="collaborations" aria-pressed="false" aria-controls="paper-list">Collaborations <span>6</span></button>
+      </div>
+      <div class="filter-summary">
+        <p id="filter-description">All research, from spatial memory to robot learning.</p>
+        <p id="paper-count" role="status" aria-live="polite" aria-atomic="true">15 papers</p>
+      </div>
+      <div id="paper-list">
+      <article class="paper" data-category="theme-spatial">
+        <div class="paper-media"><img src="./images/dejavenu/dejavenu.jpg?v=20261208c" alt="DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments" loading="lazy" decoding="async"><video muted loop playsinline preload="none" aria-label="DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments — animated preview"><source src="./images/dejavenu/dejavenu_after.mp4?v=20261208b" type="video/mp4"></video><button class="preview-toggle" type="button" aria-pressed="false" aria-label="Play preview: DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments">Play preview</button></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/DejaVenu/">DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments</a></h3>
+          <p class="authors"><strong>Juexiao Zhang*</strong>, <a href="https://lucamacesanu.wixsite.com/lucamacesanu">Luca Macesanu*</a>, <a href="https://yanhengzhu.com/research.html">Yanheng Zhu</a>, <a href="https://www.linkedin.com/in/kamil-imam-809886146/">Mohammed K Imam</a>, <a href="https://www.linkedin.com/in/yaxi-wang-27640944b">Yaxi Wang</a>, <a href="https://www.linkedin.com/in/greta-perez-haiek-7722bb211/">Greta Perez-Haiek</a>, <a href="https://premskhdwl.wixsite.com/portfolio">Prem Sukhadwala</a>, <a href="https://gaaaavin.github.io/">Xinhao Liu</a>, <a href="https://jingz6676.github.io/">Jing Zhang</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a> (* for equal contribution)</p>
+          <p class="venue"><em>arXiv 2026</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2612.06469">arXiv</a> <a href="https://ai4ce.github.io/DejaVenu/">project page</a> <a href="https://github.com/ai4ce/DejaVenu">code</a> <a href="https://huggingface.co/datasets/juexzz/DejaZoo">dataset</a></div>
+          <p class="paper-description">Metric-free spatial memory from RGB alone: a graph of place cells that remembers what each place held, visit by visit, and keeps up as objects move.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-spatial">
+        <div class="paper-media"><img src="./images/msg-nips24/msg.jpg" alt="Multiview Scene Graph" loading="lazy" decoding="async"><video muted loop playsinline preload="none" aria-label="Multiview Scene Graph — animated preview"><source src="./images/msg-nips24/msg_after.mp4" type="video/mp4"></video><button class="preview-toggle" type="button" aria-pressed="false" aria-label="Play preview: Multiview Scene Graph">Play preview</button></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/MSG/"> Multiview Scene Graph </a></h3>
+          <p class="authors"><strong>Juexiao Zhang</strong>, Gao Zhu, <a href="https://louis-leee.github.io/">Sihang Li</a>, <a href="https://gaaaavin.github.io/">Xinhao Liu</a>, Haorui Song, Xinran Tang, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a></p>
+          <p class="venue"><em>NeurIPS 2024</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2410.11187">arXiv</a> <a href="https://ai4ce.github.io/MSG/">project page</a> <a href="https://github.com/ai4ce/MSG">code</a></div>
+          <p class="paper-description">Build multiview place+object scene graph from unposed RGB image set.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-robot">
+        <div class="paper-media"><img src="images/victr-teaser.gif" alt="VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/VICTR/"> VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models </a></h3>
+          <p class="authors"><a href="https://lucamacesanu.wixsite.com/lucamacesanu">Luca Macesanu</a>, <a href="https://lewiszzz-zhang.github.io/">Tianluo Zhang</a>, <a href="https://adityx23.github.io/adityapatil/">Aditya Patil</a>, <a href="https://hannibalofbarca.github.io/">Archit Sharma</a>, <a href="https://kevinangers.github.io/">Kevin Angers</a>, <a href="https://engineering.nyu.edu/faculty/christopher-clark">Christopher M. Clark</a><sup>&Dagger;</sup>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a><sup>&Dagger;</sup>, <strong>Juexiao Zhang</strong><sup>&Dagger;</sup> (<sup>&Dagger;</sup> for co-advising)</p>
+          <p class="venue"><em>arXiv preprint</em>, 2026 <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2611.08698">arXiv</a> <a href="https://ai4ce.github.io/VICTR/">Project Page</a> <a href="https://github.com/ai4ce/VICTR">Code</a> <a href="https://huggingface.co/collections/ai4ce/victr-value-informed-in-context-learning-for-vlas">HuggingFace</a></div>
+          <p class="paper-description">Use a video demonstration of an unseen task as reference to predict task progress, then retrieve demonstration chunks by progress and inject them into the VLA for in-context learning.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-robot">
+        <div class="paper-media"><img src="images/intact-teaser.gif" alt="From Intention to Execution Probing the Generalization Boundaries of Vision-Language-Action Models" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/INT-ACT/"> From Intention to Execution Probing the Generalization Boundaries of Vision-Language-Action Models </a></h3>
+          <p class="authors"><a href="https://irvingf7.github.io/">Irving Fang*</a>, <strong>Juexiao Zhang *</strong><sup>&dagger;</sup>, <a href="https://tsb0601.github.io/">Shengbang Tong</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>, (* for equal contribution, <sup>&dagger;</sup> for project lead)</p>
+          <p class="venue"><em>Under review</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2506.09930">arXiv</a> <a href="https://ai4ce.github.io/INT-ACT/">Project Page</a> <a href="https://github.com/ai4ce/INT-ACT">Code</a> <a href="https://huggingface.co/collections/ai4ce/intact-probing-suite-684e5601e9ed640fdd9b994b">HuggingFace</a></div>
+          <p class="paper-description">When building a VLA from VLMs, how much generalization power can it get?</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-robot">
+        <div class="paper-media"><img src="./images/seedo/seedo.jpg" alt="VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model" loading="lazy" decoding="async"><video muted loop playsinline preload="none" aria-label="VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model — animated preview"><source src="./images/seedo/seedo_after.mp4" type="video/mp4"></video><button class="preview-toggle" type="button" aria-pressed="false" aria-label="Play preview: VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model">Play preview</button></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/SeeDo/"> VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model </a></h3>
+          <p class="authors"><a href="https://scholar.google.com/citations?user=ACFrFnYAAAAJ&hl=en">Beichen Wang*</a>, <strong>Juexiao Zhang*</strong>, <a href="https://www.linkedin.com/in/shuwen-dong-1342832b1/">Shuwen Dong&dagger;</a>, <a href="https://irvingf7.github.io/">Irving Fang&dagger;</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a> (*&dagger; for equal contribution)</p>
+          <p class="venue"><em>IROS 2025</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2410.08792">arXiv</a> <a href="https://ai4ce.github.io/SeeDo/">project page</a> <a href="https://github.com/ai4ce/SeeDo">code</a></div>
+          <p class="paper-description">Let the robot follow a human's actions by just watching one video.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-replearn">
+        <div class="paper-media"><img src="images/urlost.jpg" alt="URLOST: Unsupervised Representation Learning without Stationarity or Topology" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://arxiv.org/abs/2310.04496"> URLOST: Unsupervised Representation Learning without Stationarity or Topology </a></h3>
+          <p class="authors"><a href="https://scholar.google.com/citations?user=6WadrlgAAAAJ&hl=en">Zeyu Yun</a>, <strong>Juexiao Zhang</strong>, <a href="https://yann.lecun.com/">Yann LeCun</a>, <a href="https://yubeichen.com/">Yubei Chen</a></p>
+          <p class="venue"><em>ICLR 2025</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2310.04496">arXiv</a></div>
+          <p class="paper-description">An unsupervised representation learning for high-dimensional data without explicit stationarity and topology.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-replearn">
+        <div class="paper-media"><img src="images/actformer.png" alt="Actformer: Scalable Collaborative Perception via Active Queries" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://coperception.github.io/ActFormer/"> Actformer: Scalable Collaborative Perception via Active Queries </a></h3>
+          <p class="authors"><a href="https://hsz0403.github.io/">Suozhi Huang*</a>, <strong>Juexiao Zhang*</strong>, <a href="https://yimingli-page.github.io/">Yiming Li</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a> (* for equal contribution)</p>
+          <p class="venue"><em>ICRA, 2024</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2403.04968">arXiv</a> <a href="https://coperception.github.io/ActFormer/">project page</a> <a href="https://github.com/coperception/ActFormer">code</a></div>
+          <p class="paper-description">A collaborative BEV Transformer for 3D object detection where each BEV query can actively select relevant cameras for information aggregation based on their pose information, instead of interacting with all cameras indiscriminately.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-replearn">
+        <div class="paper-media"><img src="images/corl-star.jpg" alt="Multi-Robot Scene Completion: Towards Task-Agnostic Collaborative Perception" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://openreview.net/forum?id=hW0tcXOJas2"> Multi-Robot Scene Completion: Towards Task-Agnostic Collaborative Perception </a></h3>
+          <p class="authors"><a href="https://roboticsyimingli.github.io/">Yiming Li*</a>, <strong>Juexiao Zhang*</strong>, <a href="https://dekun.me/">Dekun Ma</a>, <a href="https://yuewang.xyz/">Yue Wang</a>, <a href="https://engineering.nyu.edu/faculty/chen-feng">Chen Feng</a> (* for equal contribution)</p>
+          <p class="venue"><em>CoRL</em>, 2022 <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://openreview.net/forum?id=hW0tcXOJas2">paper</a> <a href="https://coperception.github.io/star/">project page</a> <a href="https://github.com/coperception/star">code</a></div>
+          <p class="paper-description">A task-tgnostic framwork that allows asynchronous training for Collaborative perception. An autoencoder that amortizes communication in spatial-temporal domain.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="theme-replearn">
+        <div class="paper-media"><img src="images/word-emb-vis.jpg" alt="Word Embedding Visualization via Dictionary Learning" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3>Word Embedding Visualization via Dictionary Learning</h3>
+          <p class="authors"><strong>Juexiao Zhang*</strong>, <a href="https://yubeichen.com/">Yubei Chen*</a>, <a href="https://scholar.google.com/citations?user=7N-ethYAAAAJ&hl=en">Brian Cheung</a>, <a href="http://www.rctn.org/bruno/">Bruno Olshausen</a> (* for equal contribution)</p>
+          <p class="venue"><em>arXiv preprint arXiv:1910.03833</em> <span class="contribution">Lead / major contribution</span></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/1910.03833">paper</a> <a href="https://github.com/juexZZ/WordEmbVis">code</a></div>
+          <p class="paper-description">Decomposed word embedding via dictionary learning and spectral clustering and discover elemantary semantic factors.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="collaborations">
+        <div class="paper-media"><img src="images/citypedia-teaser.gif" alt="CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/CityPedia/"> CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis </a></h3>
+          <p class="authors">Ruixuan Zhang, <strong>Juexiao Zhang</strong>, Zerun Liu, <a href="https://engineering.nyu.edu/faculty/kaan-ozbay">Kaan Ozbay</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a></p>
+          <p class="venue"><em>arXiv preprint</em>, 2026</p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2612.00548">arXiv</a> <a href="https://ai4ce.github.io/CityPedia/">Project Page</a> <a href="https://github.com/ai4ce/CityPedia">Code</a></div>
+          <p class="paper-description">Encode urban camera footage once into a sparse visual encyclopedia of atoms, then ground new concepts from a few masked exemplars without rerunning the image encoder.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="collaborations">
+        <div class="paper-media"><img src="images/covision.jpg" alt="Co-VisiON: Co-Visibility ReasONing on Sparse Image Sets of Indoor Scenes" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3>Co-VisiON: Co-Visibility ReasONing on Sparse Image Sets of Indoor Scenes</h3>
+          <p class="authors"><a href="https://chaocheco.github.io/">Chao Chen</a>, <a href="https://dangnobel.github.io/">Nobel Dang</a>, <strong>Juexiao Zhang</strong>, Wenkai Sun, <a href="https://www.linkedin.com/in/pengfei-zheng-87584a258/">Pengfei Zheng</a>, Xuhang He, <a href="https://yimengye.github.io/">Yimeng Ye</a>, <a href="https://tsrinivasan.substack.com/">Taarun Srinivas</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a></p>
+          <p class="venue"><em>2nd Human-inspired Computer Vision, ICCV 2025 Workshop</em>, 2025</p>
+          <div class="paper-links"><strong>Outstanding Paper Award</strong></div>
+          <p class="paper-description">We reason about co-visibility relations within sparse indoor image sets to build complete scene understanding.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="collaborations">
+        <div class="paper-media"><img src="images/SeeUnSafe-Ruixuan.jpg" alt="When Language and Vision Meet Road Safety: Leveraging Multimodal Large Language Models for Video-Based Traffic Accident Analysis" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://doi.org/10.1016/j.aap.2024.108077"> When Language and Vision Meet Road Safety: Leveraging Multimodal Large Language Models for Video-Based Traffic Accident Analysis </a></h3>
+          <p class="authors">Ruixuan Zhang, Beichen Wang, <strong>Juexiao Zhang</strong>, Zilin Bian, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>, <a href="https://engineering.nyu.edu/faculty/kaan-ozbay">Kaan Ozbay</a></p>
+          <p class="venue"><em>Accident Analysis &amp; Prevention</em>, 2025, <strong>NYC Vision Zero Award 2025</strong></p>
+          <div class="paper-links"><a href="https://doi.org/10.1016/j.aap.2024.108077">paper</a> <a href="https://engineering.nyu.edu/news/new-ai-language-vision-models-transform-traffic-video-analysis-improve-road-safety">news report</a></div>
+          <p class="paper-description">Leverage Multimodal LLMs to interpret traffic accident videos and surface structured safety insights for roadway risk analysis.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="collaborations">
+        <div class="paper-media"><img src="images/citywalker.png" alt="CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/CityWalker/"> CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos </a></h3>
+          <p class="authors"><a href="https://gaaaavin.github.io/">Xinhao Liu</a>, Jintong Li, Yicheng Jiang, Niranjan Sujay, Zhicheng Yang, <strong>Juexiao Zhang</strong>, Jone Abanes, <a href="https://www.linkedin.com/in/jing-zhang-4b7163285/">Jing Zhang</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>,</p>
+          <p class="venue"><em>CVPR 2025</em></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2411.17820">arXiv</a> <a href="https://ai4ce.github.io/CityWalker/">Project Page</a> <a href="https://github.com/ai4ce/CityWalker">Code</a> <a href="https://huggingface.co/datasets/ai4ce/CityWalker">Data</a></div>
+          <p class="paper-description">We leverage thousands of hours of online city walking and driving videos to train autonomous agents for robust, generalizable navigation in urban environments through scalable, data-driven imitation learning.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="collaborations">
+        <div class="paper-media"><img src="images/luwa-cvpr24/luwa1.jpg" alt="LUWA Dataset: Learning Lithic Use-Wear Analysis on Microscopic Images" loading="lazy" decoding="async"><img class="alternate-image" src="images/luwa-cvpr24/luwa2.jpg" alt="" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/LUWA/"> LUWA Dataset: Learning Lithic Use-Wear Analysis on Microscopic Images </a></h3>
+          <p class="authors"><a href="https://www.linkedin.com/in/jing-zhang-4b7163285/"> Jing Zhang*</a>, <a href="https://irvingf7.github.io/">Irving Fang*</a>, Hao Wu, <a href="https://www.linkedin.com/in/akshat-kaushik/">Akshat Kaushik</a>, <a href="https://as.nyu.edu/departments/anthropology/people/graduate-students/doctoral-students/alice-rodriguez.html">Alice Rodriguez</a>, <a href="https://www.linkedin.com/in/hanwen-zhao-2523a4104/">Hanwen Zhao</a>, <strong>Juexiao Zhang</strong>, Zhuo Zheng, <a href="https://wp.nyu.edu/faculty-iovita/">Radu Iovita</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a> (* for equal contribution)</p>
+          <p class="venue"><em>CVPR</em>, 2024. <strong> Highlight</strong></p>
+          <div class="paper-links"><a href="https://ai4ce.github.io/LUWA/">project page</a> <a href="https://arxiv.org/abs/2403.13171">arXiv</a> <a href="https://github.com/ai4ce/LUWA">code</a></div>
+          <p class="paper-description">Paleoanthropology meets cutting-edge computer vision! <br> We create the first Lithic Use-Wear Analysis (LUWA) dataset and challenge Large Vision Model and Large Language and Vision Model with it.</p>
+        </div>
+      </article>
+      <article class="paper" data-category="collaborations">
+        <div class="paper-media"><img src="images/LLM4VPR.jpg" alt="Tell Me Where You Are: Multimodal LLMs Meet Place Recognition" loading="lazy" decoding="async"></div>
+        <div class="paper-body">
+          <h3><a href="https://ai4ce.github.io/LLM4VPR/"> Tell Me Where You Are: Multimodal LLMs Meet Place Recognition </a></h3>
+          <p class="authors"><a href="https://zonglinl.github.io/">Zonglin Lyu</a>, <strong>Juexiao Zhang</strong>, <a href="https://scholar.google.com/citations?user=m4ChlREAAAAJ&hl=en">Mingxuan Lu</a>, <a href="https://yimingli-page.github.io/">Yiming Li</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a></p>
+          <p class="venue"><em>Under review.</em></p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2406.17520">arXiv</a> <a href="https://ai4ce.github.io/LLM4VPR/">project page</a> <a href="https://github.com/ai4ce/LLM4VPR">code</a></div>
+          <p class="paper-description">Can multimodal LLMs help visual place recognition?</p>
+        </div>
+      </article>
+      </div>
+      <p class="research-note">Lead / major contribution: first, co-first, project lead, second, or last author.</p>
+    </section>
 
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading>Experience</heading>
-            <p>
-              <strong>Microsoft Research Redmond</strong>, Jun 2026 - Aug 2026 | Research Intern | Spatial Memory
-              <br>
-              <strong>Samsung Research America</strong>, 2025 | Research Intern | Text-to-Image Generation
-            </p>
-          </td>
-        </tr>
-      </tbody></table>
-
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-        <td style="padding:16px;width:100%;vertical-align:middle">
-          <heading>Research</heading>
-          <p>
-            <!-- fill in: research interest or others -->
-          </p>
-        </td>
-      </tr>
-    </tbody></table>
-      
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle" colspan="2">
-            <p><strong>💡Lead &amp; major contributions✨</strong> (first/co-first/project lead/second/last author).</p>
-          </td>
-        </tr>
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/victr-teaser.gif' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://ai4ce.github.io/VICTR/">
-              <papertitle>VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models</papertitle>
-            </a>
-            <br>
-            <a href="https://lucamacesanu.wixsite.com/lucamacesanu">Luca Macesanu</a>,
-            <a href="https://lewiszzz-zhang.github.io/">Tianluo Zhang</a>,
-            <a href="https://adityx23.github.io/adityapatil/">Aditya Patil</a>,
-            <a href="https://hannibalofbarca.github.io/">Archit Sharma</a>,
-            <a href="https://kevinangers.github.io/">Kevin Angers</a>,
-            <a href="https://engineering.nyu.edu/faculty/christopher-clark">Christopher M. Clark</a><sup>&Dagger;</sup>,
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a><sup>&Dagger;</sup>,
-            <strong>Juexiao Zhang</strong><sup>&Dagger;</sup>
-            (<sup>&Dagger;</sup> for co-advising)
-            <br>
-            <em>arXiv preprint</em>, 2026
-            <br>
-            <a href="https://arxiv.org/abs/2611.08698">arXiv</a>
-            /
-            <a href="https://ai4ce.github.io/VICTR/">Project Page</a>
-            /
-            <a href="https://github.com/ai4ce/VICTR">Code</a>
-            /
-            <a href="https://huggingface.co/collections/ai4ce/victr-value-informed-in-context-learning-for-vlas">HuggingFace</a>
-            <p></p>
-            <p>Use a video demonstration of an unseen task as reference to predict task progress, then retrieve demonstration chunks by progress and inject them into the VLA for in-context learning.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/intact-teaser.gif' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://ai4ce.github.io/INT-ACT/">
-              <papertitle>From Intention to Execution Probing the Generalization Boundaries of Vision-Language-Action Models</papertitle>
-            </a>
-            <br>
-            <a href="https://irvingf7.github.io/">Irving Fang*</a>,
-            <strong>Juexiao Zhang *</strong><sup>&dagger;</sup>,
-            <a href="https://tsb0601.github.io/">Shengbang Tong</a>,   
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>, 
-            (* for equal contribution, <sup>&dagger;</sup> for project lead)
-            <br>
-            <em>Under review</em>
-            <br>
-            <a href="https://arxiv.org/abs/2506.09930">arXiv</a>
-              /
-            <a href="https://ai4ce.github.io/INT-ACT/">Project Page</a>
-            /
-            <a href="https://github.com/ai4ce/INT-ACT">Code</a>
-            /
-            <a href="https://huggingface.co/collections/ai4ce/intact-probing-suite-684e5601e9ed640fdd9b994b">HuggingFace</a>
-            <p></p>
-            <p>When building a VLA from VLMs, how much generalization power can it get?</p>
-          </td>
-        </tr>
-
-      <tr onmouseout="seedo_stop()" onmouseover="seedo_start()">
-          <!-- <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/seedo.jpg' width="200">
-          </td> -->
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="one">
-              <div class="two" id='seedo_after'>
-                <video width=100% height=100% id="seedo_video" muted autoplay loop>
-                  <source src="./images/seedo/seedo_after.mp4" type="video/mp4">
-                </video>
-              </div>
-
-              <img src='./images/seedo/seedo.jpg' width="160" height="160" id="seedo_image">
-            </div>
-            <script type="text/javascript">
-              
-              function seedo_start() {
-                // when mouse is over the image, make the video visible
-                document.getElementById('seedo_after').style.opacity = "1";
-                // make the image invisible
-                document.getElementById('seedo_image').style.opacity = "0";
-                document.getElementById('seedo_video').play(); // somehow this can prevent jittering
-              }
-
-              function seedo_stop() {
-                document.getElementById('seedo_after').style.opacity = "0";
-                //make the image visible again
-                document.getElementById('seedo_image').style.opacity = "1";
-                document.getElementById('seedo_video').pause(); // somehow this can prevent jittering
-                document.getElementById('seedo_video').currentTime = 0;
-              }
-              seedo_stop()
-            </script>
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://ai4ce.github.io/SeeDo/">
-              <papertitle>VLM See, Robot Do:
-                Human Demo Video to Robot Action Plan via Vision Language Model</papertitle>
-            </a>
-            <br>
-            <a href="https://scholar.google.com/citations?user=ACFrFnYAAAAJ&hl=en">Beichen Wang*</a>, 
-            <strong>Juexiao Zhang*</strong>, 
-            <a href="https://www.linkedin.com/in/shuwen-dong-1342832b1/">Shuwen Dong&dagger;</a>, 
-            <a href="https://irvingf7.github.io/">Irving Fang&dagger;</a>, 
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a>
-            (*&dagger; for equal contribution)
-            <br>
-            <em>IROS 2025</em>
-            <br>
-            <a href="https://arxiv.org/abs/2410.08792">arXiv</a>
-            /
-            <a href="https://ai4ce.github.io/SeeDo/">project page</a>
-            /
-            <a href="https://github.com/ai4ce/SeeDo">code</a>
-            <p></p>
-            <p>Let the robot follow a human's actions by just watching one video.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/urlost.jpg' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://arxiv.org/abs/2310.04496">
-              <papertitle>URLOST: Unsupervised Representation Learning without Stationarity or Topology</papertitle>
-            </a>
-            <br>
-            <a href="https://scholar.google.com/citations?user=6WadrlgAAAAJ&hl=en">Zeyu Yun</a>, 
-            <strong>Juexiao Zhang</strong>, 
-            <a href="https://yann.lecun.com/">Yann LeCun</a>, 
-            <a href="https://yubeichen.com/">Yubei Chen</a>
-            <br>
-            <em>ICLR 2025</em>
-            <br>
-            <a href="https://arxiv.org/abs/2310.04496">arXiv</a>
-              <!-- / -->
-            <!-- <a href="https://coperception.github.io/star/">Project Page</a> -->
-            <p></p>
-            <p>An unsupervised representation learning for high-dimensional data without explicit stationarity and topology.</p>
-          </td>
-        </tr>
-
-        <tr onmouseout="msg_stop()" onmouseover="msg_start()">
-          <!-- <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/msg-nips24/msg.jpg' width="200">
-          </td> -->
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="one">
-              <div class="two" id='msg_after'>
-                <video width=100% height=100% id="msg_video" muted autoplay loop>
-                  <source src="./images/msg-nips24/msg_after.mp4" type="video/mp4">
-                </video>
-              </div>
-
-              <img src='./images/msg-nips24/msg.jpg' width="160" height="160" id="msg_image">
-            </div>
-            <script type="text/javascript">
-              
-              function msg_start() {
-                // when mouse is over the image, make the video visible
-                document.getElementById('msg_after').style.opacity = "1";
-                // make the image invisible
-                document.getElementById('msg_image').style.opacity = "0";
-                document.getElementById('msg_video').play(); // somehow this can prevent jittering
-              }
-
-              function msg_stop() {
-                document.getElementById('msg_after').style.opacity = "0";
-                //make the image visible again
-                document.getElementById('msg_image').style.opacity = "1";
-                document.getElementById('msg_video').pause(); // somehow this can prevent jittering
-                document.getElementById('msg_video').currentTime = 0;
-              }
-              msg_stop()
-            </script>
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://ai4ce.github.io/MSG/">
-              <papertitle>Multiview Scene Graph</papertitle>
-            </a>
-            <br>
-            <strong>Juexiao Zhang</strong>, 
-            <a href="">Gao Zhu</a>,
-            <a href="https://louis-leee.github.io/">Sihang Li</a>, 
-            <a href="https://gaaaavin.github.io/">Xinhao Liu</a>, 
-            <a href="">Haorui Song</a>,
-            <a href="">Xinran Tang</a>,
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a>
-            <br>
-            <em>NeurIPS 2024</em>
-            <br>
-            <a href="https://arxiv.org/abs/2410.11187">arXiv</a>
-            /
-            <a href="https://ai4ce.github.io/MSG/">project page</a>
-            /
-            <a href="https://github.com/ai4ce/MSG">code</a>
-            <!-- <em> Camera ready coming soon. </em> -->
-            <p></p>
-            <p>Build multiview place+object scene graph from unposed RGB image set.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/actformer.png' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://coperception.github.io/ActFormer/">
-              <papertitle>Actformer: Scalable Collaborative Perception via Active Queries</papertitle>
-            </a>
-            <br>
-            <a href="https://hsz0403.github.io/">Suozhi Huang*</a>, <strong>Juexiao Zhang*</strong>, <a href="https://yimingli-page.github.io/">Yiming Li</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a>
-            (* for equal contribution)
-            <br>
-            <em>ICRA, 2024</em>
-            <br>
-            <a href="https://arxiv.org/abs/2403.04968">arXiv</a>
-            /
-            <a href="https://coperception.github.io/ActFormer/">project page</a>
-            /
-            <a href="https://github.com/coperception/ActFormer">code</a>
-            <p></p>
-            <p> A collaborative BEV Transformer for 3D object detection where each BEV query can actively select relevant cameras for information aggregation based on their pose information, instead of interacting with all cameras indiscriminately.</p>
-          </td>
-        </tr>
-					
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/corl-star.jpg' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://openreview.net/forum?id=hW0tcXOJas2">
-              <papertitle>Multi-Robot Scene Completion: Towards Task-Agnostic Collaborative Perception</papertitle>
-            </a>
-            <br>
-            <a href="https://roboticsyimingli.github.io/">Yiming Li*</a>, <strong>Juexiao Zhang*</strong>, <a href="https://dekun.me/">Dekun Ma</a>, <a href="https://yuewang.xyz/">Yue Wang</a>, <a href="https://engineering.nyu.edu/faculty/chen-feng">Chen Feng</a>
-            (* for equal contribution)
-            <br>
-            <em>CoRL</em>, 2022
-            <br>
-            <!-- <a href="data/Shelhamer2015.bib">bibtex</a> -->
-            <a href="https://openreview.net/forum?id=hW0tcXOJas2">paper</a>
-            /
-            <a href="https://coperception.github.io/star/">project page</a>
-            /
-            <a href="https://github.com/coperception/star">code</a>
-            <p></p>
-            <p>A task-tgnostic framwork that allows asynchronous training for Collaborative perception. An autoencoder that amortizes communication in spatial-temporal domain.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/word-emb-vis.jpg' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-              <papertitle>Word Embedding Visualization via Dictionary Learning</papertitle>
-            <br>
-            <strong>Juexiao Zhang*</strong>, <a href="https://yubeichen.com/">Yubei Chen*</a>, <a href="https://scholar.google.com/citations?user=7N-ethYAAAAJ&hl=en">Brian Cheung</a>, <a href="http://www.rctn.org/bruno/">Bruno Olshausen</a>
-            (* for equal contribution)
-            <br>
-            <em>arXiv preprint arXiv:1910.03833</em>
-            <br>
-            <a href="https://arxiv.org/abs/1910.03833">paper</a>
-            /
-            <a href="https://github.com/juexZZ/WordEmbVis">code</a>
-            <p></p>
-            <p>Decomposed word embedding via dictionary learning and spectral clustering and discover elemantary semantic factors.</p>
-          </td>
-        </tr>
-        <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle" colspan="2">
-            <p><strong>🤝 Collaborations with wonderful collaborators ✨</strong>.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/covision.jpg' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <papertitle>Co-VisiON: Co-Visibility ReasONing on Sparse Image Sets of Indoor Scenes</papertitle>
-            <br>
-            <a href="https://chaocheco.github.io/">Chao Chen</a>,
-            <a href="https://dangnobel.github.io/">Nobel Dang</a>,
-            <strong>Juexiao Zhang</strong>,
-            <a href="">Wenkai Sun</a>,
-            <a href="https://www.linkedin.com/in/pengfei-zheng-87584a258/">Pengfei Zheng</a>,
-            <a href="">Xuhang He</a>,
-            <a href="https://yimengye.github.io/">Yimeng Ye</a>,
-            <a href="https://tsrinivasan.substack.com/">Taarun Srinivas</a>,
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>
-            <br>
-            <em>2nd Human-inspired Computer Vision, ICCV 2025 Workshop</em>, 2025
-            <br>
-            <strong>Outstanding Paper Award</strong>
-            <p></p>
-            <p>We reason about co-visibility relations within sparse indoor image sets to build complete scene understanding.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/SeeUnSafe-Ruixuan.jpg' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://doi.org/10.1016/j.aap.2024.108077">
-              <papertitle>When Language and Vision Meet Road Safety: Leveraging Multimodal Large Language Models for Video-Based Traffic Accident Analysis</papertitle>
-            </a>
-            <br>
-            <a href="">Ruixuan Zhang</a>,
-            <a href="">Beichen Wang</a>,
-            <strong>Juexiao Zhang</strong>,
-            <a href="">Zilin Bian</a>,
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>,
-            <a href="https://engineering.nyu.edu/faculty/kaan-ozbay">Kaan Ozbay</a>
-            <br>
-            <em>Accident Analysis &amp; Prevention</em>, 2025, <strong>NYC Vision Zero Award 2025</strong>
-            <br>
-            <a href="https://doi.org/10.1016/j.aap.2024.108077">paper</a>
-            /
-            <a href="https://engineering.nyu.edu/news/new-ai-language-vision-models-transform-traffic-video-analysis-improve-road-safety">news report</a>
-            <p></p>
-            <p>Leverage Multimodal LLMs to interpret traffic accident videos and surface structured safety insights for roadway risk analysis.</p>
-          </td>
-        </tr>
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/citywalker.png' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://arxiv.org/abs/2310.04496">
-              <papertitle>CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos</papertitle>
-            </a>
-            <br>
-            <a href="https://gaaaavin.github.io/">Xinhao Liu</a>,
-            <a href="">Jintong Li</a>, 
-            <a href="">Yicheng Jiang</a>,
-            <a href="">Niranjan Sujay</a>,  
-            <a href="">Zhicheng Yang</a>, 
-            <strong>Juexiao Zhang</strong>,
-            <a href="">Jone Abanes</a>,
-            <a href="https://www.linkedin.com/in/jing-zhang-4b7163285/">Jing Zhang</a>,   
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>, 
-            <br>
-            <em>CVPR 2025</em>
-            <br>
-            <a href="https://arxiv.org/abs/2411.17820">arXiv</a>
-              <!-- / -->
-            <a href="https://ai4ce.github.io/CityWalker/">Project Page</a>
-            /
-            <a href="https://github.com/ai4ce/CityWalker">Code</a>
-            /
-            <a href="https://huggingface.co/datasets/ai4ce/CityWalker">Data</a>
-            <p></p>
-            <p>We leverage thousands of hours of online city walking and driving videos to train autonomous agents for robust, generalizable navigation in urban environments through scalable, data-driven imitation learning.</p>
-          </td>
-        </tr>
-
-        <tr onmouseout="luwa_stop()" onmouseover="luwa_start()" >
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="one">
-              <div class="two" id='luwa_image'>
-                <img src='images/luwa-cvpr24/luwa2.jpg' width="160"></div>
-              <img src='images/luwa-cvpr24/luwa1.jpg' width="160">
-            </div>
-            <script type="text/javascript">
-              function luwa_start() {
-                document.getElementById('luwa_image').style.opacity = "1";
-              }
-
-              function luwa_stop() {
-                document.getElementById('luwa_image').style.opacity = "0";
-              }
-              luwa_stop()
-            </script>
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://ai4ce.github.io/LUWA/">
-              <papertitle>LUWA Dataset: Learning Lithic Use-Wear Analysis on Microscopic Images</papertitle>
-            </a>
-            <br>
-            <a href="https://www.linkedin.com/in/jing-zhang-4b7163285/"> Jing Zhang*</a>,
-            <a href="https://irvingf7.github.io/">Irving Fang*</a>, 
-            <a href="">Hao Wu</a>, 
-            <a href="https://www.linkedin.com/in/akshat-kaushik/">Akshat Kaushik</a>, 
-            <a href="https://as.nyu.edu/departments/anthropology/people/graduate-students/doctoral-students/alice-rodriguez.html">Alice Rodriguez</a>, 
-            <a href="https://www.linkedin.com/in/hanwen-zhao-2523a4104/">Hanwen Zhao</a>, 
-            <strong>Juexiao Zhang</strong>, 
-            <a href="">Zhuo Zheng</a>, 
-            <a href="https://wp.nyu.edu/faculty-iovita/">Radu Iovita</a>,
-            <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ">Chen Feng</a>
-            (* for equal contribution)
-            <br>
-            <em>CVPR</em>, 2024. <strong> Highlight</strong>
-            <br>
-            <a href="https://ai4ce.github.io/LUWA/">project page</a>
-            /
-            <a href="https://arxiv.org/abs/2403.13171">arXiv</a>
-            /
-            <a href="https://github.com/ai4ce/LUWA">code</a>
-            
-            <p></p>
-            <p>Paleoanthropology meets cutting-edge computer vision! <br> We create the first Lithic Use-Wear Analysis (LUWA) dataset and challenge Large Vision Model and Large Language and Vision Model with it.</p>
-          </td>
-        </tr>
-
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src='images/LLM4VPR.jpg' width="200">
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://ai4ce.github.io/LLM4VPR/">
-              <papertitle>Tell Me Where You Are: Multimodal LLMs Meet Place Recognition</papertitle>
-            </a>
-            <br>
-            <a href="https://zonglinl.github.io/">Zonglin Lyu</a>, <strong>Juexiao Zhang</strong>, <a href="https://scholar.google.com/citations?user=m4ChlREAAAAJ&hl=en">Mingxuan Lu</a>, <a href="https://yimingli-page.github.io/">Yiming Li</a>, <a href="https://scholar.google.com/citations?user=YeG8ZM0AAAAJ&hl=en">Chen Feng</a>
-            <br>
-            <em>Under review.</em>
-            <br>
-            <a href="https://arxiv.org/abs/2406.17520">arXiv</a>
-            /
-            <a href="https://ai4ce.github.io/LLM4VPR/">project page</a>
-            /
-            <a href="https://github.com/ai4ce/LLM4VPR">code</a>
-            <!-- <em> Code coming soon. </em> -->
-            <p></p>
-            <p>Can multimodal LLMs help visual place recognition?</p>
-          </td>
-        </tr>
-        <!-- template from Jon Barron -->
-          <!-- <tr onmouseout="dreamfusion_stop()" onmouseover="dreamfusion_start()"  bgcolor="#ffffd0">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='dreamfusion_image'><video  width=100% height=100% muted autoplay loop>
-                <source src="images/dreamfusion.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-                </video></div>
-                <img src='images/dreamfusion.jpg' width="160">
-              </div>
-              <script type="text/javascript">
-                function dreamfusion_start() {
-                  document.getElementById('dreamfusion_image').style.opacity = "1";
-                }
-
-                function dreamfusion_stop() {
-                  document.getElementById('dreamfusion_image').style.opacity = "0";
-                }
-                dreamfusion_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://dreamfusion3d.github.io/">
-                <papertitle>DreamFusion: Text-to-3D using 2D Diffusion</papertitle>
-              </a>
-              <br>
-              <a href="https://cs.stanford.edu/~poole/">Ben Poole</a>,
-              <a href="https://www.ajayj.com/">Ajay Jain</a>,
-              <strong>Jonathan T. Barron</strong>,
-							<a href="https://bmild.github.io/">Ben Mildenhall</a>
-              <br>
-              <em>arXiv</em>, 2022
-              <br>
-              <a href="https://dreamfusion3d.github.io/">project page</a>
-              /
-              <a href="https://arxiv.org/abs/2209.14988">arXiv</a>
-              /
-              <a href="https://dreamfusion3d.github.io/gallery.html">gallery</a>
-              <p></p>
-              <p>
-              We optimize a NeRF from scratch using a pretrained text-to-image diffusion model to do text-to-3D generative modeling.
-              </p>
-            </td>
-          </tr> -->
-					
-        </tbody></table>
-
-
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-          <tr>
-            <td>
-              <heading>Service</heading>
-              <p>
-                Reviewer NeurIPS, ICLR, ICML, CVPR, ECCV, ICRA, IROS. 
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading>Awards/Scholarships</heading>
-            <p>
-              National Scholarship in Tsinghua University, 2017
-            <br>
-              Scholarship of Academic Excellence in Tsinghua University, 2017
-            <br>
-              Scholarship of Outstanding Voluntary Work in Tsinghua University, 2017
-            </p>
-          </td>
-        </tr>
-      </tbody></table>
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-      <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-        <tr>
-          <td>
-            <heading>Misc</heading>
-            <p>
-              In my spare time, I enjoy playing soccer, making coffee, reading, photograph and travel.</a> 
-            </p>
-          </td>
-        </tr>
-      </tbody></table>
-
-      </tbody></table>
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:0px">
-            <br>
-            <p style="text-align:right;font-size:small;">
-              <br>
-              Website template from <a href="https://jonbarron.info/">Jon Barron</a>'s, <a href="https://github.com/jonbarron/jonbarron_website">source code</a>.
-            </p>
-          </td>
-        </tr>
-      </tbody></table>
-      </td>
-    </tr>
-  </table>
+    <div class="background" id="background">
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ul class="entries">
+          <li><span class="entry-date">2023 – present</span><a href="https://cs.nyu.edu/home/index.html">New York University</a><span>Ph.D. in Computer Science</span></li>
+          <li><span class="entry-date">2021 – 2023</span><a href="https://cs.nyu.edu/home/index.html">New York University</a><span>M.S. in Computer Science</span></li>
+          <li><span class="entry-date">2016 – 2020</span><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a><span>B.S. in Electrical Engineering</span></li>
+        </ul>
+      </section>
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <ul class="entries">
+          <li><span class="entry-date">Jun – Aug 2026</span><strong>Microsoft Research Redmond</strong><span>Research Intern · Spatial Memory</span></li>
+          <li><span class="entry-date">May – Aug 2025</span><strong>Samsung Research America</strong><span>Research Intern · Text-to-Image Generation</span></li>
+        </ul>
+      </section>
+    </div>
+    <section class="compact-section" aria-labelledby="service-heading"><h2 id="service-heading">Service</h2><p>Reviewer for NeurIPS, ICLR, ICML, CVPR, ECCV, ICRA, IROS, and RSS.</p></section>
+    <section class="compact-section" aria-labelledby="awards-heading"><h2 id="awards-heading">Awards &amp; scholarships</h2><ul class="awards"><li>National Scholarship, Tsinghua University <span>2017</span></li><li>Scholarship of Academic Excellence, Tsinghua University <span>2017</span></li><li>Scholarship of Outstanding Voluntary Work, Tsinghua University <span>2017</span></li></ul></section>
+    <section class="compact-section" aria-labelledby="beyond-heading"><h2 id="beyond-heading">Beyond research</h2><p>In my spare time, I enjoy playing soccer, making coffee, reading, photography, and travel.</p></section>
+    <footer><span>Juexiao Zhang <span lang="zh">· 觉晓</span></span></footer>
+  </main>
 </body>
-
 </html>
